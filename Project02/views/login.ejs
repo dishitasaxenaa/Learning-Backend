@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Shortener</title>
+</head>
+<body>
+    <h1>Login</h1>
+    <form method="POST" action="/user/login">
+        <label for="username">Username:</label>
+        <input type="text" name="username"placeholder="JohnDoe12" required>
+        <label for="email">Email:</label>
+        <input type="text" name="email" placeholder="johndoe@mail.com" required>
+        <label for="password">Password:</label>
+        <input type="text" name="password" placeholder="12345" required>
+        <button type="submit">Submit</button>
+    </form>
+    <% if (locals.error_message) { %>
+      <div><%= error_message %></div>
+    <% } %>
+
+    <span>Don't have an account?</span> <a href="/user/signup">Sign up</a>
+</body>
+</html>

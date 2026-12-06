@@ -18,4 +18,4 @@ const urlSchema = new mongoose.Schema({
 
 const URL = new mongoose.model("URL", urlSchema);
 
-module.exports = URL;
+module.exports = URL; 
